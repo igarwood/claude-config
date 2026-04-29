@@ -1,0 +1,12 @@
+- [One change at a time](feedback_one_change_at_a_time.md) — only change one parameter at a time when debugging model convergence
+- [Figures directory](feedback_figures_location.md) — figures go under indie/figures/, not processed_data/
+- [Neutral tone in notes](feedback_neutral_tone_in_notes.md) — analysis summaries should be objective, no implicit value judgments
+- [NaN-safe operations](feedback_nan_handling.md) — always use nanmean/omitnan in MATLAB; NaNs from trial boundaries propagate silently
+- [Edge artifacts](feedback_edge_artifacts.md) — pad before smoothing/convolution, trim after; conv 'same' zero-pads edges
+- [Indie Bowser Behave1 training](user_bowser_behave1.md) — Indie trained Bowser on Behave1 for 5 months; data at cd4/Bowser_Behavior_Behave1
+- [Event-aligned xlabel](feedback_event_aligned_xlabel.md) — x-axis must say 'Time since <event> (ms)', not generic 'Time (ms)'
+- [Python execution gate](feedback_python_independence.md) — only run Python independently after user says "run_python_commands_independently"
+- [No try-catch](feedback_no_try_catch.md) — never use try/catch in MATLAB; let errors surface for debugging
+- [No zero-fill](feedback_no_zero_fill.md) — never replace NaN/missing data with zeros; zeros carry domain meaning (e.g. no spike)
+- [250807 display sensor failure](project_250807_display_sensor.md) — display sensor down on 250807; disTarg2On unreliable, use Targ2On or skip
+- [No co-author attribution](feedback_no_coauthor.md) — never add Claude as co-author on commits; Claude is a tool, not an author

@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__pesaranlab-kb__kb",
+      "mcp__pesaranlab-analyze__browse",
+      "mcp__pesaranlab-analyze__read",
+      "mcp__pesaranlab-analyze__search"
+    ]
+  },
+  "mcpServers": {
+    "pesaranlab-analyze": {
+      "type": "http",
+      "url": "http://localhost:8080/mcp"
+    },
+    "pesaranlab-kb": {
+      "type": "http",
+      "url": "http://localhost:8082/mcp"
+    },
+    "server-mcp": {
+      "type": "http",
+      "url": "http://localhost:8086/mcp"
+    },
+    "dropbox": {
+      "type": "http",
+      "url": "http://localhost:8087/mcp"
+    }
+  }
+}

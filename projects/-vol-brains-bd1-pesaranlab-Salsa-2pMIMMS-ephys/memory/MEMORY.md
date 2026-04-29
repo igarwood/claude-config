@@ -1,0 +1,1 @@
+- [Follow directions literally](feedback_literal_directions.md) — implement exactly what's asked, don't extrapolate or remove unrequested sections

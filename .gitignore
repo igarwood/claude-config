@@ -1,0 +1,24 @@
+# Ignore everything by default
+*
+
+# Track these config files
+!.gitignore
+!CLAUDE.md
+!settings.json
+!settings.local.json
+!mcp_servers.json
+
+# Track skills
+!skills/
+!skills/*/
+!skills/**
+
+# Track global memory
+!memory/
+!memory/**
+
+# Track per-project memory
+!projects/
+!projects/*/
+!projects/*/memory/
+!projects/*/memory/**

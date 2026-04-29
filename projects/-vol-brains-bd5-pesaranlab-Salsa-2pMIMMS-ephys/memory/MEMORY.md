@@ -1,0 +1,6 @@
+- [No co-author line](feedback_no_coauthor.md) — Do not add Claude as co-author in git commits
+- [Keep group numbers](feedback_group_selection.md) — Don't substitute analysis groups; flag upstream processing needs instead
+- [ROI app updates](project_roi_app.md) — app2.mlapp: new pipeline loading, freedraw + snap-to-cell for dark-nucleus cells
+- [Descriptive variable names](feedback_variable_naming.md) — Clarity >> brevity; no single-letter vars or unclear acronyms
+- [Avoid sgtitle overlap](feedback_matlab_sgtitle.md) — Use annotation textbox instead of sgtitle to avoid subplot title collision
+- [Save figures to indie/figs](feedback_figure_save_location.md) — Figures go in matlab/mfiles/indie/figs/<subfolder>, not top-level figures/

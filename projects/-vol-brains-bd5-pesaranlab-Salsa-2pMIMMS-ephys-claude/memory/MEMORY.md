@@ -1,0 +1,3 @@
+- [Search paths preference](feedback_search_paths.md) — search MONKEYDIR first, not stale paths like /mnt/raid
+- [Script naming convention](feedback_script_naming.md) — new MATLAB scripts use mYYMMDD_description.m with today's date
+- [No data transpose](feedback_no_data_transpose.md) — never transpose image data; transform ROIs/masks to match data orientation instead

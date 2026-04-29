@@ -1,0 +1,2 @@
+- [Remind to commit analyze changes](feedback_analyze_commits.md) — after editing /home/indie/analyze, ask user to commit
+- [No Co-Authored-By in commits](feedback_no_coauthor.md) — never add AI attribution trailers to commit messages
